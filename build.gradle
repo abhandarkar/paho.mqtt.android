@@ -15,9 +15,10 @@ buildscript {
 
 ext{
 
-    compileSdkVersion = 24
+    compileSdk = 33
     buildToolsVersion = '23.0.3'
-
+    minSdk = 23
+    targetSdk = 33
 
     group = 'org.eclipse.paho'
 
@@ -31,7 +32,7 @@ ext{
 
     mavenUrl = "https://repo.eclipse.org/content/repositories/paho-releases/"
 
-    supportLibVersion = '24.2.1'
+    support_version = '24.2.1'
 
 }
 

@@ -97,7 +97,7 @@ public class ParcelableMqttMessage extends MqttMessage implements Parcelable {
 	/**
 	 * A creator which creates the message object from a parcel
 	 */
-	public static final Parcelable.Creator<ParcelableMqttMessage> CREATOR = new Parcelable.Creator<ParcelableMqttMessage>() {
+	public static final Creator<ParcelableMqttMessage> CREATOR = new Creator<ParcelableMqttMessage>() {
 
 		/**
 		 * Creates a message from the parcel object

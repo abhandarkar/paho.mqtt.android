@@ -41,7 +41,8 @@ import android.os.Bundle;
 import android.os.IBinder;
 import android.os.PowerManager;
 import android.os.PowerManager.WakeLock;
-import android.support.v4.content.LocalBroadcastManager;
+
+import androidx.localbroadcastmanager.content.LocalBroadcastManager;
 
 /**
  * <p>
@@ -610,7 +611,7 @@ public class MqttService extends Service implements MqttTraceHandler {
   // Extend Service
 
   /**
-   * @see android.app.Service#onCreate()
+   * @see Service#onCreate()
    */
   @Override
   public void onCreate() {
@@ -628,7 +629,7 @@ public class MqttService extends Service implements MqttTraceHandler {
 
 
 	/**
-	 * @see android.app.Service#onDestroy()
+	 * @see Service#onDestroy()
 	 */
 	@Override
 	public void onDestroy() {
@@ -651,7 +652,7 @@ public class MqttService extends Service implements MqttTraceHandler {
 	}
 
   /**
-   * @see android.app.Service#onBind(Intent)
+   * @see Service#onBind(Intent)
    */
   @Override
   public IBinder onBind(Intent intent) {
@@ -665,7 +666,7 @@ public class MqttService extends Service implements MqttTraceHandler {
   }
 
   /**
-   * @see android.app.Service#onStartCommand(Intent,int,int)
+   * @see Service#onStartCommand(Intent,int,int)
    */
   @Override
   public int onStartCommand(final Intent intent, int flags, final int startId) {

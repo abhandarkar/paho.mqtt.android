@@ -30,7 +30,7 @@ import android.util.Log;
 
 public class MqttV3Receiver implements MqttCallback{
 
-    private final java.io.PrintStream reportStream;
+    private final PrintStream reportStream;
     private boolean reportConnectionLoss = true;
     private boolean connected = false;
     private String clientId;
@@ -51,7 +51,7 @@ public class MqttV3Receiver implements MqttCallback{
         }
     }
 
-    private java.util.List<ReceivedMessage> receivedMessages = Collections.synchronizedList(new java.util.ArrayList<ReceivedMessage>());
+    private List<ReceivedMessage> receivedMessages = Collections.synchronizedList(new java.util.ArrayList<ReceivedMessage>());
 
     /**
      * @param mqttClient
@@ -155,7 +155,7 @@ public class MqttV3Receiver implements MqttCallback{
             return false;
         }
 
-        if (!java.util.Arrays.equals(sentBytes,
+        if (!Arrays.equals(sentBytes,
                 receivedMessage.message.getPayload())) {
             report("Received invalid payload="
                     + Arrays.toString(receivedMessage.message.getPayload()) + "\n" + "Sent:"

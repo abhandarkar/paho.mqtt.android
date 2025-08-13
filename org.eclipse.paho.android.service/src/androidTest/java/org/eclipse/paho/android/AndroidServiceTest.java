@@ -200,7 +200,7 @@ public class AndroidServiceTest extends AndroidTestCase {
             int[] topicQos = {0};
             byte[] message = new byte[largeSize];
 
-            java.util.Arrays.fill(message, (byte) 's');
+            Arrays.fill(message, (byte) 's');
 
             subToken = mqttClient.subscribe(topicNames, topicQos, null, null);
             subToken.waitForCompletion(waitForCompletionTime);
